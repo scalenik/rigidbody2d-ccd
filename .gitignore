@@ -1,0 +1,6 @@
+build/
+.DS_Store
+*.command
+Отчёт/
+ШПАРГАЛКА.md
+frames/

@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Запустить демо",
+      "type": "shell",
+      "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && cmake --build build -j4 && ./build/rigidbody2d",
+      "options": { "env": { "PATH": "/opt/homebrew/bin:/usr/local/bin:${env:PATH}" } },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "silent", "clear": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Только собрать",
+      "type": "shell",
+      "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && cmake --build build -j4",
+      "options": { "env": { "PATH": "/opt/homebrew/bin:/usr/local/bin:${env:PATH}" } },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Замеры",
+      "type": "shell",
+      "command": "./build/rigidbody2d --bench --frames 600 && echo && ./build/rigidbody2d --sweep",
+      "options": { "env": { "PATH": "/opt/homebrew/bin:/usr/local/bin:${env:PATH}" } },
+      "problemMatcher": []
+    }
+  ]
+}

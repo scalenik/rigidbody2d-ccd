@@ -1,0 +1,25 @@
+{
+  "editor.fontSize": 15,
+  "editor.renderWhitespace": "none",
+  "editor.minimap.enabled": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 500,
+  "C_Cpp.default.cppStandard": "c++17",
+  "cmake.configureOnOpen": false,
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "explorer.sortOrder": "type",
+  "files.exclude": {
+    "**/.DS_Store": true,
+    ".vscode": true,
+    "build": true,
+    "media": true,
+    "Отчёт": true,
+    "CMakeLists.txt": true,
+    "*.command": true,
+    "*.md": true,
+    "src/main.cpp": true
+  },
+  "search.exclude": {
+    "build": true
+  }
+}
